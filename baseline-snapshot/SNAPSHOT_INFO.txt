@@ -1,0 +1,2 @@
+2026-11-23T11:15:52Z
+Baseline snapshot: full copy of src/, docs/, and root config files before assignment work.
