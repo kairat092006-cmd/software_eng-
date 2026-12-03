@@ -1,0 +1,86 @@
+:root {
+  --border: #d4d4d8;
+  --text: #18181b;
+  --muted: #71717a;
+  --low: #16a34a;
+  --medium: #d97706;
+  --high: #dc2626;
+  --error-bg: #fef2f2;
+  --error-text: #b91c1c;
+  --success-bg: #f0fdf4;
+  --success-text: #15803d;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f4f4f5;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 30rem;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+h1 { font-size: 1.5rem; margin: 0 0 1rem; }
+h2 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
+
+label { display: block; font-size: 0.875rem; font-weight: 600; margin: 0.75rem 0 0.25rem; }
+
+input, select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+button {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 0.6rem;
+  border: none;
+  border-radius: 8px;
+  background: #18181b;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:hover { background: #3f3f46; }
+
+#feedback { min-height: 1.25rem; font-size: 0.875rem; margin: 0.75rem 0 0; }
+#feedback.error { color: var(--error-text); background: var(--error-bg); border: 1px solid #fecaca; border-radius: 8px; padding: 0.5rem 0.75rem; }
+#feedback.success { color: var(--success-text); background: var(--success-bg); border: 1px solid #bbf7d0; border-radius: 8px; padding: 0.5rem 0.75rem; }
+
+#task-list { list-style: none; margin: 0; padding: 0; }
+#task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0.25rem;
+  border-bottom: 1px solid var(--border);
+}
+#task-list li.empty { color: var(--muted); border-bottom: none; }
+.task-title { overflow-wrap: anywhere; }
+
+.badge {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  color: #fff;
+}
+.badge-low { background: var(--low); }
+.badge-medium { background: var(--medium); }
+.badge-high { background: var(--high); }
